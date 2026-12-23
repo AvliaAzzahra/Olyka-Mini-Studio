@@ -1,0 +1,6 @@
+{
+  "name": "Olyka — Studio Konversi Dokumen & Gambar",
+  "description": "Website konversi dokumen dan gambar yang diproses sepenuhnya di browser tanpa server, database, atau login.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
